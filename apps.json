@@ -8,18 +8,18 @@
       "bundleIdentifier": "br.com.pedro.t3movie",
       "developerName": "alenkpedro",
       "subtitle": "Gestão e revisão de vídeos",
-      "localizedDescription": "Versão pessoal e não oficial baseada no código do T3 Code. Sem vínculo com a T3 Tools. O download requer o Mac do proprietário na mesma rede Wi-Fi.",
-      "iconURL": "http://t3movie.local:38742/icon.png",
-      "tintColor": "#8875DB",
+      "localizedDescription": "Cliente independente baseado no T3 Code, sem vínculo com a T3 Tools. Conecte seu servidor T3 para gerenciar vídeos e acompanhar revisões. As skills disponíveis dependem do ambiente conectado.",
+      "iconURL": "https://github.com/alenkpedro/t3-movie-altstore/releases/download/v2.5.0-3/icon.png",
+      "tintColor": "#EF1236",
       "category": "developer",
       "versions": [
         {
           "version": "2.5.0",
           "buildVersion": "3",
-          "date": "2026-12-14",
-          "localizedDescription": "Gestão (quadro de produção por projeto, cards com etapa, prazo, checklist, comentários e conversa) e Revisão (versões, notas por tempo e ponto na imagem, Aprovar / Pedir ajustes enviando para a conversa), baseadas no DougBot. Barra de progresso de tarefas acima do composer.",
-          "downloadURL": "http://t3movie.local:38742/T3-Movie.ipa",
-          "size": 51249758,
+          "date": "2026-12-15",
+          "localizedDescription": "Gestão, Kanban, revisão de vídeos e painel de agentes. O seletor de orquestração aparece conforme as skills disponíveis no servidor.",
+          "downloadURL": "https://github.com/alenkpedro/t3-movie-altstore/releases/download/v2.5.0-3/T3-Movie.ipa",
+          "size": 50342736,
           "minOSVersion": "18.0"
         }
       ],
@@ -35,5 +35,7 @@
       }
     }
   ],
-  "news": []
+  "news": [],
+  "iconURL": "https://github.com/alenkpedro/t3-movie-altstore/releases/download/v2.5.0-3/icon.png",
+  "tintColor": "#EF1236"
 }
