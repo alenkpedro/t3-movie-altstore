@@ -17,9 +17,9 @@
           "version": "2.5.0",
           "buildVersion": "3",
           "date": "2026-12-14",
-          "localizedDescription": "Nome e identificador próprios do T3 Movie, Gestão e Revisão na barra principal, mapa de agentes e T3 Connect.",
+          "localizedDescription": "Gestão (quadro de produção por projeto, cards com etapa, prazo, checklist, comentários e conversa) e Revisão (versões, notas por tempo e ponto na imagem, Aprovar / Pedir ajustes enviando para a conversa), baseadas no DougBot. Barra de progresso de tarefas acima do composer.",
           "downloadURL": "http://t3movie.local:38742/T3-Movie.ipa",
-          "size": 51211990,
+          "size": 51249758,
           "minOSVersion": "18.0"
         }
       ],
