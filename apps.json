@@ -1,0 +1,39 @@
+{
+  "name": "Maestro",
+  "identifier": "com.alenkpedro.maestro.source",
+  "sourceURL": "https://raw.githubusercontent.com/alenkpedro/maestro-altstore/main/apps.json",
+  "apps": [
+    {
+      "name": "T3 Maestro",
+      "bundleIdentifier": "br.com.pedro.t3maestro",
+      "developerName": "alenkpedro",
+      "subtitle": "Orquestração de agentes",
+      "localizedDescription": "Versão pessoal e não oficial baseada no código do T3 Code. Sem vínculo com a T3 Tools. O download requer o Mac do proprietário na mesma rede Wi-Fi.",
+      "iconURL": "http://maestro-alt.local:38742/icon.png",
+      "tintColor": "#8875DB",
+      "category": "developer",
+      "versions": [
+        {
+          "version": "2.5.0",
+          "buildVersion": "1",
+          "date": "2026-12-14",
+          "localizedDescription": "Mapa de agentes com zoom e seleção de tarefas.",
+          "downloadURL": "http://maestro-alt.local:38742/Maestro.ipa",
+          "size": 53645746,
+          "minOSVersion": "18.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {
+          "NSCameraUsageDescription": "Allow T3 Code to use your camera to scan pairing QR codes and take photos to attach.",
+          "NSFaceIDUsageDescription": "Allow T3Maestro to access your Face ID biometric data.",
+          "NSLocalNetworkUsageDescription": "Allow T3 Code to connect to T3 Code servers on your local network or tailnet.",
+          "NSMicrophoneUsageDescription": "Allow T3 Code to use your microphone for voice input.",
+          "NSPhotoLibraryAddUsageDescription": "Allow T3 Code to save images and videos to your photo library."
+        }
+      }
+    }
+  ],
+  "news": []
+}
