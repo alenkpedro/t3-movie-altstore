@@ -9,10 +9,19 @@
       "developerName": "alenkpedro",
       "subtitle": "Gestão e revisão de vídeos",
       "localizedDescription": "Cliente independente baseado no T3 Code, sem vínculo com a T3 Tools. Conecte seu servidor T3 para gerenciar vídeos e acompanhar revisões. As skills disponíveis dependem do ambiente conectado.",
-      "iconURL": "https://github.com/alenkpedro/t3-movie-altstore/releases/download/v2.5.0-3/icon.png",
+      "iconURL": "https://github.com/alenkpedro/t3-movie-altstore/releases/download/v2.5.2-5/icon.png",
       "tintColor": "#EF1236",
       "category": "developer",
       "versions": [
+        {
+          "version": "2.5.2",
+          "buildVersion": "5",
+          "date": "2026-12-15",
+          "localizedDescription": "Novo ícone do T3 Movie em pixel art.",
+          "downloadURL": "https://github.com/alenkpedro/t3-movie-altstore/releases/download/v2.5.2-5/T3-Movie.ipa",
+          "size": 49806548,
+          "minOSVersion": "18.0"
+        },
         {
           "version": "2.5.1",
           "buildVersion": "4",
@@ -45,6 +54,6 @@
     }
   ],
   "news": [],
-  "iconURL": "https://github.com/alenkpedro/t3-movie-altstore/releases/download/v2.5.0-3/icon.png",
+  "iconURL": "https://github.com/alenkpedro/t3-movie-altstore/releases/download/v2.5.2-5/icon.png",
   "tintColor": "#EF1236"
 }
