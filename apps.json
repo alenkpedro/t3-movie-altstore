@@ -14,6 +14,15 @@
       "category": "developer",
       "versions": [
         {
+          "version": "2.5.1",
+          "buildVersion": "4",
+          "date": "2026-12-15",
+          "localizedDescription": "Revisão com navegação quadro a quadro e controles fixos ao marcar pontos. Em tela cheia, toque no lápis para escrever a nota.",
+          "downloadURL": "https://github.com/alenkpedro/t3-movie-altstore/releases/download/v2.5.1-4/T3-Movie.ipa",
+          "size": 50346620,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "2.5.0",
           "buildVersion": "3",
           "date": "2026-12-15",
