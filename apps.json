@@ -1,13 +1,13 @@
 {
-  "name": "Maestro",
+  "name": "T3 Movie",
   "identifier": "com.alenkpedro.maestro.source",
   "sourceURL": "https://raw.githubusercontent.com/alenkpedro/maestro-altstore/main/apps.json",
   "apps": [
     {
-      "name": "T3 Maestro",
+      "name": "T3 Movie",
       "bundleIdentifier": "br.com.pedro.t3maestro",
       "developerName": "alenkpedro",
-      "subtitle": "Orquestração de agentes",
+      "subtitle": "Gestão e revisão de vídeos",
       "localizedDescription": "Versão pessoal e não oficial baseada no código do T3 Code. Sem vínculo com a T3 Tools. O download requer o Mac do proprietário na mesma rede Wi-Fi.",
       "iconURL": "http://maestro-alt.local:38742/icon.png",
       "tintColor": "#8875DB",
@@ -15,11 +15,11 @@
       "versions": [
         {
           "version": "2.5.0",
-          "buildVersion": "1",
+          "buildVersion": "2",
           "date": "2026-12-14",
-          "localizedDescription": "Mapa de agentes com zoom e seleção de tarefas.",
+          "localizedDescription": "Gestão e Revisão na barra principal, mapa de agentes e configuração do T3 Connect.",
           "downloadURL": "http://maestro-alt.local:38742/Maestro.ipa",
-          "size": 53645746,
+          "size": 53654844,
           "minOSVersion": "18.0"
         }
       ],
