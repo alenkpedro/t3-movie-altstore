@@ -14,6 +14,15 @@
       "category": "developer",
       "versions": [
         {
+          "version": "2.5.4",
+          "buildVersion": "7",
+          "date": "2026-12-15",
+          "localizedDescription": "Marque entrada e saída para anotar um trecho ou escolha Vídeo inteiro, inclusive em tela cheia.",
+          "downloadURL": "https://github.com/alenkpedro/t3-movie-altstore/releases/download/v2.5.4-7/T3-Movie.ipa",
+          "size": 49812266,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "2.5.3",
           "buildVersion": "6",
           "date": "2026-12-15",
