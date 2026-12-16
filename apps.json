@@ -14,6 +14,15 @@
       "category": "developer",
       "versions": [
         {
+          "version": "2.5.5",
+          "buildVersion": "8",
+          "date": "2026-12-15",
+          "localizedDescription": "Dite notas de revisão pelo microfone do chat e confira o texto antes de salvar, inclusive em tela cheia.",
+          "downloadURL": "https://github.com/alenkpedro/t3-movie-altstore/releases/download/v2.5.5-8/T3-Movie.ipa",
+          "size": 49809941,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "2.5.4",
           "buildVersion": "7",
           "date": "2026-12-15",
