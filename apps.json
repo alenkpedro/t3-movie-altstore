@@ -14,6 +14,15 @@
       "category": "developer",
       "versions": [
         {
+          "version": "2.5.3",
+          "buildVersion": "6",
+          "date": "2026-12-15",
+          "localizedDescription": "Notas laterais na revisão em tela cheia. Escreva ao lado do vídeo e toque em uma nota para ir ao trecho.",
+          "downloadURL": "https://github.com/alenkpedro/t3-movie-altstore/releases/download/v2.5.3-6/T3-Movie.ipa",
+          "size": 49808978,
+          "minOSVersion": "18.0"
+        },
+        {
           "version": "2.5.2",
           "buildVersion": "5",
           "date": "2026-12-15",
